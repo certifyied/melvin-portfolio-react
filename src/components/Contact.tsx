@@ -134,7 +134,7 @@ export default function Contact() {
 
             {/* Full-body avatar image */}
             <img
-              src="/public/melvin-avatar.png" 
+              src="/images/melvin-avatar.png"
               alt="Illustrated full-body avatar of Melvin Thambi"
               className="melvin-avatar"
               loading="lazy"
